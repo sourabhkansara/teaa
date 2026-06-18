@@ -1,0 +1,22 @@
+# Terraform local state files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.backup
+*.log
+*.zip
+*.tfplan
+*.tfout
+
+# Local Terraform directories
+.terraform/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.vscode/
+.idea/
+*.iml
